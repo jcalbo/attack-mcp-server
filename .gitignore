@@ -1,0 +1,36 @@
+# Python bytecode / caches
+*.py[cod]
+__pycache__/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Logs
+*.log
+server.log
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS artifacts
+.DS_Store
+
+# ATT&CK data backups (if you want to keep only the main JSON in git)
+backups/
+*.backup
+enterprise-attack.json.tmp
+enterprise-attack.json.backup*
